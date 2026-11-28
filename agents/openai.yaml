@@ -1,0 +1,4 @@
+interface:
+  display_name: "时装模特重新选角"
+  short_description: "批量重新选角为自然真实的年轻成年模特，保留原动作和服装，禁用爆炸头"
+  default_prompt: "使用 $runninghub-fashion-model-recaster 为目标目录每张原图设计3个不同模特形象，保留原动作和服装，使用英文提示词及RunningHub Sunburst Official，以3:4、2K、max和5并发生图。"
